@@ -1,75 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Krupa | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krupa | Portfolio</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Navigation -->
-    <header>
-        <nav>
-            <h1>KR</h1>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="#footer">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<!-- Navbar -->
+<header>
+    <nav>
+		<h1>KR</h1>
+		<ul>
+			<li><a href="#home">Home</a></li>
+			<li><a href="#about">About</a></li>
+			<li><a href="#experiences">Experiences</a></li>
+			<li><a href="#projects">Projects</a></li>
+		</ul>
+	</nav>
+	
+</header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <h1>Hi, I’m Krupa!</h1>
-        <h3>Turning ideas into functional, elegant software experiences.</h3>
-    </section>
+<!-- Hero -->
+<section id="home" class="hero">
+    <h1>Hi, I’m Krupa!</h1>
+    <h3>Turning ideas into functional, elegant software experiences.</h3>
+</section>
 
-    <!-- About Section -->
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            I’m a computer science major at the University of British Columbia and an aspiring software engineer. I love coding and solving problems, and I enjoy building projects that let me explore new ideas and technologies. I’m passionate about creating practical solutions that can make a difference, and I’m always excited to learn, grow, and challenge myself along the way.
-        </p>
-    </section>
+<!-- About Section -->
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+        I’m a computer science major at the University of British Columbia and an aspiring software engineer. I love coding and solving problems, and I enjoy building projects that let me explore new ideas and technologies. I’m passionate about creating practical solutions that can make a difference, and I’m always excited to learn, grow, and challenge myself along the way.
+    </p>
+</section>
 
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2>Projects</h2>
-        <div class="project-grid">
-            <div class="project-card">
-                <h3>Project 1</h3>
-                <p>Description of your project.</p>
-                <a href="#" target="_blank">View Project</a>
+<!-- Experience Section -->
+<section id="experiences" class="section" style="max-width: 700px; margin: 2rem auto 8rem auto; background: rgba(245,245,255,0.97); border-radius: 18px; box-shadow: 0 8px 32px rgba(80,40,120,0.13); padding: 2.5rem 2rem;">
+    <h2 style="text-align:center; margin-top:0; margin-bottom:2rem;">Experiences</h2>
+    <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+        <!-- Experience Template Start -->
+        <div style="background: #f7f3ff; border-radius: 12px; box-shadow: 0 2px 10px rgba(120,80,180,0.07); padding: 1.5rem 1.2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap;">
+                <div>
+                    <h3 style="margin:0 0 0.2rem 0; font-size:1.25rem;">[Organization / Company Name]</h3>
+                    <div style="font-weight: 500; color: #005fc0; margin-bottom: 0.2rem;">[Position Title]</div>
+                </div>
+                <div style="color: #005fc0; font-size: 0.98rem; min-width: 120px; text-align: right;">
+                    [Start Date] – [End Date]
+                </div>
             </div>
-            <div class="project-card">
-                <h3>Project 2</h3>
-                <p>Description of your project.</p>
-                <a href="#" target="_blank">View Project</a>
-            </div>
-            <div class="project-card">
-                <h3>Project 3</h3>
-                <p>Description of your project.</p>
-                <a href="#" target="_blank">View Project</a>
-            </div>
+            <p style="margin:0.7rem 0 0.5rem 0; color:#333;">
+                [Brief description of your role, responsibilities, and achievements. You can use 2-3 sentences to summarize your experience.]
+            </p>
+            <!-- <a href="#" target="_blank" style="color:#fff; background:#005fc0; padding:0.4rem 1rem; border-radius:5px; text-decoration:none; font-size:0.98rem; display:inline-block; margin-top:0.5rem;">View Project</a> -->
         </div>
-    </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Email me at: <a href="mailto:krupajrav@gmail.com">krupajrav@gmail.com</a></p>
-        <p>Find me on:
-            <a href="https://www.linkedin.com/in/krupajraval/">LinkedIn</a> | <a href="https://github.com/krupa-r">GitHub</a>
-        </p>
-    </section>
+        <div style="background: #f7f3ff; border-radius: 12px; box-shadow: 0 2px 10px rgba(120,80,180,0.07); padding: 1.5rem 1.2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap;">
+                <div>
+                    <h3 style="margin:0 0 0.2rem 0; font-size:1.25rem;">UBC MINT</h3>
+                    <div style="font-weight: 500; color: #005fc0; margin-bottom: 0.2rem;">Software Developer & UI/UX Designer</div>
+                </div>
+                <div style="color: #005fc0; font-size: 0.98rem; min-width: 120px; text-align: right;">
+                    May 2025 – Present
+                </div>
+            </div>
+            <p style="margin:0.7rem 0 0.5rem 0; color:#333;">
+                Worked on a multidisciplinary team to develop a web application for medical imaging analysis. Implemented new features, improved UI/UX, and collaborated with researchers to deliver a robust solution.
+            </p>
+            <!-- <a href="#" target="_blank" style="color:#fff; background:#005fc0; padding:0.4rem 1rem; border-radius:5px; text-decoration:none; font-size:0.98rem; display:inline-block; margin-top:0.5rem;">View Project</a> -->
+        </div>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2025 Your Name. All rights reserved.</p>
-    </footer>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="project-grid">
+        <div class="project-card">
+            <h3>Project 1</h3>
+            <p>Description of your project.</p>
+            <a href="#" target="_blank">View Project</a>
+        </div>
+        <div class="project-card">
+            <h3>Project 2</h3>
+            <p>Description of your project.</p>
+            <a href="#" target="_blank">View Project</a>
+        </div>
+        <div class="project-card">
+            <h3>Project 3</h3>
+            <p>Description of your project.</p>
+            <a href="#" target="_blank">View Project</a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>
+        Contact me: <a href="mailto:krupajrav@gmail.com">Email</a> |
+        <a href="https://www.linkedin.com/in/krupajraval/" target="_blank" rel="noopener">LinkedIn</a> |
+        <a href="https://github.com/krupa-r" target="_blank" rel="noopener">GitHub</a> |
+        © 2025 Krupa Raval. All rights reserved.
+    </p>
+</footer>
+
 
 </body>
 </html>
